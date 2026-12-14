@@ -2,3 +2,6 @@
 	path = habits
 	url = https://github.com/awslabs/aws-code-habits.git
 	branch = main
+[submodule "deployments"]
+	path = deployments
+	url = https://github.com/matthew-l-weber/aws-deployments.git
